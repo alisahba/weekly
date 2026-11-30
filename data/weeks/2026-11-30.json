@@ -1,0 +1,855 @@
+{
+  "id": "2026-11-30",
+  "label": "30 November – 6 December",
+  "start": "2026-11-30",
+  "format": "5",
+  "notes": [
+    "No breakfast this week: just the 5 dinners.",
+    "Cook in number order: salmon and prawns first while they're freshest.",
+    "4 and 5 are back from 26 Oct because you gave them 👍.",
+    "One 600g chicken pack covers 3 and 4, so nothing goes in the freezer.",
+    "Menu approved by you with the toggles.",
+    "Nutrition is estimated per serving from ingredient weights."
+  ],
+  "dinners": [
+    {
+      "night": 1,
+      "colour": "#2B50FF",
+      "ink": "#FFFFFF",
+      "title": "Salmon with crushed minted peas & crispy potatoes",
+      "cuisine": "European",
+      "airFryer": true,
+      "time": "30 min",
+      "method": "Air fryer + pan",
+      "kcal": "≈555 kcal",
+      "protein": "≈38g",
+      "fibre": "≈9g",
+      "ingredients": [
+        {
+          "qty": "2 fillets (260g)",
+          "item": "boneless salmon"
+        },
+        {
+          "qty": "300g",
+          "item": "baby potatoes, halved (left from last week; if you have less, see the tip)"
+        },
+        {
+          "qty": "300g",
+          "item": "frozen peas (freezer)"
+        },
+        {
+          "qty": "500ml",
+          "item": "water, for the peas"
+        },
+        {
+          "qty": "30g",
+          "item": "0% Greek yoghurt"
+        },
+        {
+          "qty": "10g",
+          "item": "mint leaves, chopped"
+        },
+        {
+          "qty": "½",
+          "item": "lemon (zest + 15ml juice)"
+        },
+        {
+          "qty": "1 clove",
+          "item": "garlic, grated"
+        },
+        {
+          "qty": "3 tsp (15ml)",
+          "item": "olive oil (1 potatoes, 1 salmon, 1 peas)"
+        },
+        {
+          "qty": "1 tsp",
+          "item": "salt (¼ potatoes, ½ pea water, ⅛ peas, ⅛ salmon)"
+        },
+        {
+          "qty": "¼ tsp",
+          "item": "black pepper"
+        }
+      ],
+      "steps": [
+        {
+          "text": "Air Fryer: toss the potatoes with 1 tsp oil, ¼ tsp salt and ⅛ tsp pepper. Cook at 200°C for 20 min, shaking at 10, until crisp and a knife slides in.",
+          "uses": [
+            "300g baby potatoes",
+            "1 tsp olive oil",
+            "¼ tsp salt",
+            "⅛ tsp black pepper"
+          ]
+        },
+        {
+          "text": "Pat the salmon dry, rub with 1 tsp oil, the lemon zest, ⅛ tsp salt and ⅛ tsp pepper. When the potatoes have 10 min left, add the salmon skin-side down next to them (or cook it after, 9–10 min at 200°C). Done when the thickest part flakes and is just opaque.",
+          "uses": [
+            "2 salmon fillets",
+            "1 tsp olive oil",
+            "lemon zest",
+            "⅛ tsp salt",
+            "⅛ tsp black pepper"
+          ]
+        },
+        {
+          "text": "Peas: boil 500ml water with ½ tsp salt, add the peas for 3 min, drain.",
+          "uses": [
+            "500ml water",
+            "½ tsp salt",
+            "300g frozen peas"
+          ]
+        },
+        {
+          "text": "Crush the peas roughly with a fork or potato masher, then stir in 30g yoghurt, the mint, the garlic, 15ml lemon juice, 1 tsp oil and ⅛ tsp salt.",
+          "uses": [
+            "30g Greek yoghurt",
+            "10g mint",
+            "1 garlic clove",
+            "15ml lemon juice",
+            "1 tsp olive oil",
+            "⅛ tsp salt"
+          ]
+        },
+        {
+          "text": "Taste the peas: if flat, a little more lemon or ⅛ tsp salt. Serve peas, salmon and potatoes.",
+          "uses": []
+        }
+      ],
+      "tip": "If you have less than 300g baby potatoes left, cook 80g basmati (140ml water, ¼ tsp salt) instead."
+    },
+    {
+      "night": 2,
+      "colour": "#FF3D7F",
+      "ink": "#000000",
+      "title": "Thai green prawn curry with fine beans, peppers & basmati",
+      "cuisine": "Easy Asian",
+      "airFryer": false,
+      "time": "25 min",
+      "method": "Pan",
+      "kcal": "≈530 kcal",
+      "protein": "≈31g",
+      "fibre": "≈5g",
+      "ingredients": [
+        {
+          "qty": "330g (2 × 165g)",
+          "item": "raw king prawns"
+        },
+        {
+          "qty": "400ml tin",
+          "item": "light coconut milk"
+        },
+        {
+          "qty": "35g (≈2 heaped tbsp)",
+          "item": "Thai green curry paste (Blue Dragon pot, check GF)"
+        },
+        {
+          "qty": "200g",
+          "item": "fine beans, trimmed, 3cm lengths"
+        },
+        {
+          "qty": "1",
+          "item": "pepper, 1cm strips"
+        },
+        {
+          "qty": "100g",
+          "item": "Tilda basmati, dry"
+        },
+        {
+          "qty": "175ml",
+          "item": "water, for the rice"
+        },
+        {
+          "qty": "1 tsp",
+          "item": "olive oil"
+        },
+        {
+          "qty": "1 tsp",
+          "item": "fish sauce (check GF)"
+        },
+        {
+          "qty": "½ tsp",
+          "item": "honey"
+        },
+        {
+          "qty": "1",
+          "item": "lime (½ juiced, ½ in wedges)"
+        },
+        {
+          "qty": "10g",
+          "item": "coriander, chopped"
+        },
+        {
+          "qty": "¼ tsp",
+          "item": "salt (rice only)"
+        }
+      ],
+      "steps": [
+        {
+          "text": "Rice: rinse 100g rice for 30 sec. Pan with 175ml water and ¼ tsp salt. Bring to the boil, then lid on, lowest heat, 10 min. Off the heat, lid on, 5 min.",
+          "uses": [
+            "100g basmati",
+            "175ml water",
+            "¼ tsp salt"
+          ]
+        },
+        {
+          "text": "Heat 1 tsp oil in a wok or large pan on medium for 1 min. Fry 35g curry paste for 1 min, stirring, until fragrant.",
+          "uses": [
+            "1 tsp olive oil",
+            "35g green curry paste"
+          ]
+        },
+        {
+          "text": "Shake the coconut milk and pour it all in with 1 tsp fish sauce and ½ tsp honey. Bring to a gentle bubble.",
+          "uses": [
+            "400ml light coconut milk",
+            "1 tsp fish sauce",
+            "½ tsp honey"
+          ]
+        },
+        {
+          "text": "Add the beans and pepper and simmer 4 min, until the beans are just tender but still bright green.",
+          "uses": [
+            "200g fine beans",
+            "1 pepper"
+          ]
+        },
+        {
+          "text": "Pat the prawns dry, add them and simmer gently 3–4 min, until pink all through and curled into a C.",
+          "uses": [
+            "330g prawns"
+          ]
+        },
+        {
+          "text": "Off the heat, stir in 15ml lime juice and most of the coriander.",
+          "uses": [
+            "15ml lime juice",
+            "8g coriander"
+          ]
+        },
+        {
+          "text": "Taste: the paste and fish sauce season the curry, so it gets no salt. If flat, ½ tsp fish sauce; too hot, 1 tsp lime and ½ tsp honey. Serve over rice with lime wedges and the last coriander.",
+          "uses": [
+            "½ lime",
+            "2g coriander"
+          ]
+        }
+      ],
+      "tip": "Green paste is hotter than red: 35g is medium-hot. Fridge the rest of the pot for up to 5 days."
+    },
+    {
+      "night": 3,
+      "colour": "#00A86B",
+      "ink": "#000000",
+      "title": "Chicken shawarma bowls with roast pepper & onion, rice and garlic yoghurt",
+      "cuisine": "Middle Eastern",
+      "airFryer": true,
+      "time": "35 min",
+      "method": "Air fryer + pan",
+      "kcal": "≈540 kcal",
+      "protein": "≈37g",
+      "fibre": "≈3g",
+      "ingredients": [
+        {
+          "qty": "300g",
+          "item": "chicken thigh fillets (half the 600g pack)"
+        },
+        {
+          "qty": "1",
+          "item": "pepper, 1cm strips"
+        },
+        {
+          "qty": "1",
+          "item": "red onion (½ in wedges to roast, ½ very thin to pickle)"
+        },
+        {
+          "qty": "100g",
+          "item": "Tilda basmati, dry"
+        },
+        {
+          "qty": "175ml",
+          "item": "water, for the rice"
+        },
+        {
+          "qty": "1 tsp",
+          "item": "ground cumin"
+        },
+        {
+          "qty": "1 tsp",
+          "item": "smoked paprika"
+        },
+        {
+          "qty": "½ tsp",
+          "item": "garam masala"
+        },
+        {
+          "qty": "½ tsp",
+          "item": "dried oregano"
+        },
+        {
+          "qty": "1½ cloves",
+          "item": "garlic (1 marinade, ½ yoghurt), grated"
+        },
+        {
+          "qty": "1 lemon",
+          "item": "(1 tbsp marinade, 1 tbsp pickle, 1 tsp yoghurt)"
+        },
+        {
+          "qty": "3 tsp (15ml)",
+          "item": "olive oil (1 chicken, 2 veg)"
+        },
+        {
+          "qty": "80g",
+          "item": "0% Greek yoghurt"
+        },
+        {
+          "qty": "10g",
+          "item": "flat leaf parsley, chopped"
+        },
+        {
+          "qty": "1 tsp",
+          "item": "salt (¼ rice, ¼ chicken, ⅛ veg, ⅛ pickle, ⅛ yoghurt)"
+        },
+        {
+          "qty": "⅛ tsp",
+          "item": "black pepper"
+        }
+      ],
+      "steps": [
+        {
+          "text": "Marinade: mix 1 tsp cumin, 1 tsp paprika, ½ tsp garam masala, ½ tsp oregano, 1 grated garlic clove, 1 tbsp lemon juice, 1 tsp oil, ¼ tsp salt and ⅛ tsp pepper. Coat the chicken and leave 15 min (or overnight).",
+          "uses": [
+            "300g chicken thighs",
+            "1 tsp cumin",
+            "1 tsp smoked paprika",
+            "½ tsp garam masala",
+            "½ tsp oregano",
+            "1 garlic clove",
+            "1 tbsp lemon juice",
+            "1 tsp olive oil",
+            "¼ tsp salt",
+            "⅛ tsp black pepper"
+          ]
+        },
+        {
+          "text": "Pickle: toss the thin ½ onion with 1 tbsp lemon juice and ⅛ tsp salt. Leave it while you cook.",
+          "uses": [
+            "½ red onion",
+            "1 tbsp lemon juice",
+            "⅛ tsp salt"
+          ]
+        },
+        {
+          "text": "Rice: rinse 100g rice, then pan with 175ml water and ¼ tsp salt. Bring to the boil, lid on, lowest heat 10 min, then 5 min off the heat.",
+          "uses": [
+            "100g basmati",
+            "175ml water",
+            "¼ tsp salt"
+          ]
+        },
+        {
+          "text": "Air Fryer: toss the pepper and onion wedges with 2 tsp oil and ⅛ tsp salt. Cook at 200°C for 10 min until charred at the edges. Tip into a bowl.",
+          "uses": [
+            "1 pepper",
+            "½ red onion",
+            "2 tsp olive oil",
+            "⅛ tsp salt"
+          ]
+        },
+        {
+          "text": "Air Fryer: chicken flat at 200°C for 14 min, turning at 7. Done at 75°C or when the juices run clear. Rest 2 min, then slice.",
+          "uses": [
+            "the chicken"
+          ]
+        },
+        {
+          "text": "Yoghurt: stir 80g yoghurt with ½ grated garlic clove, 1 tsp lemon juice and ⅛ tsp salt.",
+          "uses": [
+            "80g Greek yoghurt",
+            "½ garlic clove",
+            "1 tsp lemon juice",
+            "⅛ tsp salt"
+          ]
+        },
+        {
+          "text": "Build 2 bowls: rice, veg, chicken, pickled onion, yoghurt and parsley. Taste the chicken: if flat, a squeeze of lemon.",
+          "uses": [
+            "10g parsley"
+          ]
+        }
+      ],
+      "tip": "Marinate the night before for a deeper flavour: both halves of the pack get used this week (3 and 4)."
+    },
+    {
+      "night": 4,
+      "colour": "#FFB000",
+      "ink": "#000000",
+      "title": "Harissa chicken, crispy aubergine & quinoa with lemon yoghurt (👍 26 Oct)",
+      "cuisine": "Middle Eastern",
+      "airFryer": true,
+      "time": "35 min",
+      "method": "Air fryer",
+      "kcal": "≈525 kcal",
+      "protein": "≈39g",
+      "fibre": "≈8g",
+      "ingredients": [
+        {
+          "qty": "300g",
+          "item": "chicken thigh fillets (the other half of the pack)"
+        },
+        {
+          "qty": "2 tbsp (30g)",
+          "item": "harissa paste (check GF)"
+        },
+        {
+          "qty": "1 (≈300g)",
+          "item": "aubergine, 2cm cubes"
+        },
+        {
+          "qty": "1",
+          "item": "red onion, in 8 wedges"
+        },
+        {
+          "qty": "80g",
+          "item": "quinoa, dry"
+        },
+        {
+          "qty": "200ml",
+          "item": "water, for the quinoa"
+        },
+        {
+          "qty": "100g",
+          "item": "0% Greek yoghurt"
+        },
+        {
+          "qty": "½ clove",
+          "item": "garlic, grated"
+        },
+        {
+          "qty": "½",
+          "item": "lemon (≈20ml juice)"
+        },
+        {
+          "qty": "½ tsp",
+          "item": "ground cumin"
+        },
+        {
+          "qty": "1 tbsp (15ml)",
+          "item": "olive oil (1 tsp chicken, 2 tsp veg)"
+        },
+        {
+          "qty": "10g",
+          "item": "flat leaf parsley, chopped"
+        },
+        {
+          "qty": "⅞ tsp",
+          "item": "salt (¼ quinoa, ¼ chicken, ¼ veg, ⅛ yoghurt)"
+        },
+        {
+          "qty": "⅛ tsp",
+          "item": "black pepper"
+        }
+      ],
+      "steps": [
+        {
+          "text": "Chicken: mix 2 tbsp harissa, 1 tsp oil, 1 tsp lemon juice, ¼ tsp salt and ⅛ tsp pepper in a bowl. Add the thighs whole and turn to coat. (Even better marinated overnight in the fridge.)",
+          "uses": [
+            "300g chicken thighs",
+            "2 tbsp harissa",
+            "1 tsp olive oil",
+            "1 tsp lemon juice",
+            "¼ tsp salt",
+            "⅛ tsp black pepper"
+          ]
+        },
+        {
+          "text": "Quinoa: rinse 80g quinoa for 30 sec. Put it in a small pan with 200ml water and ¼ tsp salt. Bring to the boil, then lid on, lowest heat, 12 min. Off the heat, lid on, 5 min, then fluff.",
+          "uses": [
+            "80g quinoa",
+            "200ml water",
+            "¼ tsp salt"
+          ]
+        },
+        {
+          "text": "Veg: toss the aubergine cubes and onion wedges with 2 tsp oil, ½ tsp cumin and ¼ tsp salt.",
+          "uses": [
+            "1 aubergine",
+            "1 red onion",
+            "2 tsp olive oil",
+            "½ tsp cumin",
+            "¼ tsp salt"
+          ]
+        },
+        {
+          "text": "Air Fryer: veg at 200°C for 10 min, shaking at 5 min. Then lay the chicken flat on top and cook 14 min more, turning the chicken at 7 min. Done at 75°C in the thickest part, or when the juices run clear. The aubergine should be soft inside and browned at the edges.",
+          "uses": [
+            "the veg",
+            "the chicken"
+          ]
+        },
+        {
+          "text": "Lemon yoghurt: stir 100g yoghurt with the grated ½ garlic clove, 1 tsp lemon juice and ⅛ tsp salt.",
+          "uses": [
+            "100g Greek yoghurt",
+            "½ garlic clove",
+            "1 tsp lemon juice",
+            "⅛ tsp salt"
+          ]
+        },
+        {
+          "text": "Toss the quinoa with 2 tsp lemon juice and most of the parsley.",
+          "uses": [
+            "2 tsp lemon juice",
+            "8g parsley"
+          ]
+        },
+        {
+          "text": "Rest the chicken on a board for 2 min, then slice it 1cm thick.",
+          "uses": []
+        },
+        {
+          "text": "Taste a piece of aubergine. If flat, add ⅛ tsp salt over the veg. Too spicy? More yoghurt. Serve: quinoa, veg, chicken, a big spoon of yoghurt and the last of the parsley.",
+          "uses": [
+            "2g parsley"
+          ]
+        }
+      ],
+      "tip": "Brought back from 26 Oct because you gave it 👍. Harissa brings some salt, so the chicken only gets ¼ tsp; the quinoa and aubergine need their own."
+    },
+    {
+      "night": 5,
+      "colour": "#7A3CFF",
+      "ink": "#FFFFFF",
+      "title": "Feta & chickpea shakshuka (👍 26 Oct)",
+      "cuisine": "Middle Eastern",
+      "airFryer": false,
+      "time": "30 min",
+      "method": "Pan with a lid",
+      "kcal": "≈555 kcal",
+      "protein": "≈33g",
+      "fibre": "≈10g",
+      "ingredients": [
+        {
+          "qty": "6",
+          "item": "eggs"
+        },
+        {
+          "qty": "400g tin (≈240g drained)",
+          "item": "chickpeas, drained and rinsed"
+        },
+        {
+          "qty": "400g tin",
+          "item": "chopped tomatoes"
+        },
+        {
+          "qty": "1",
+          "item": "red onion, 5mm slices"
+        },
+        {
+          "qty": "1",
+          "item": "pepper, 1cm strips"
+        },
+        {
+          "qty": "2 cloves",
+          "item": "garlic, grated"
+        },
+        {
+          "qty": "1 tsp",
+          "item": "ground cumin"
+        },
+        {
+          "qty": "1 tsp",
+          "item": "smoked paprika"
+        },
+        {
+          "qty": "¼ tsp",
+          "item": "chilli flakes"
+        },
+        {
+          "qty": "100ml",
+          "item": "water"
+        },
+        {
+          "qty": "1 tbsp (15ml)",
+          "item": "olive oil"
+        },
+        {
+          "qty": "50g",
+          "item": "feta, crumbled"
+        },
+        {
+          "qty": "10g",
+          "item": "coriander and/or parsley, chopped (what's left)"
+        },
+        {
+          "qty": "⅜ tsp",
+          "item": "salt (¼ sauce, ⅛ eggs)"
+        },
+        {
+          "qty": "¼ tsp",
+          "item": "black pepper"
+        }
+      ],
+      "steps": [
+        {
+          "text": "Heat 1 tbsp oil in a 26–28cm frying pan (one with a lid) on medium for 1 min. Add the onion and pepper and cook for 6 min, stirring now and then, until soft.",
+          "uses": [
+            "1 tbsp olive oil",
+            "1 red onion",
+            "1 pepper"
+          ]
+        },
+        {
+          "text": "Stir in the garlic, 1 tsp cumin, 1 tsp smoked paprika and ¼ tsp chilli flakes. Cook 1 min.",
+          "uses": [
+            "2 garlic cloves",
+            "1 tsp cumin",
+            "1 tsp smoked paprika",
+            "¼ tsp chilli flakes"
+          ]
+        },
+        {
+          "text": "Add the tomatoes, chickpeas, 100ml water, ¼ tsp salt and ⅛ tsp pepper. Simmer for 10 min, stirring now and then, until thick enough that a spoon leaves a trail.",
+          "uses": [
+            "400g chopped tomatoes",
+            "240g chickpeas",
+            "100ml water",
+            "¼ tsp salt",
+            "⅛ tsp black pepper"
+          ]
+        },
+        {
+          "text": "Taste the sauce now, before the eggs go in: if flat, add ⅛ tsp salt; if too sharp, ½ tsp honey. The feta will add salt at the end, so keep it a little under-seasoned.",
+          "uses": []
+        },
+        {
+          "text": "Make 6 wells with a spoon and crack an egg into each. Sprinkle ⅛ tsp salt and ⅛ tsp pepper over the eggs. Lid on, low–medium, 6–8 min, until the whites are set and the yolks still wobble.",
+          "uses": [
+            "6 eggs",
+            "⅛ tsp salt",
+            "⅛ tsp black pepper"
+          ]
+        },
+        {
+          "text": "Off the heat, scatter over the feta and herbs. Serve 3 eggs each, straight from the pan.",
+          "uses": [
+            "50g feta",
+            "10g herbs"
+          ]
+        }
+      ],
+      "tip": "Brought back from 26 Oct because you gave it 👍. Check the eggs at 6 min: whites should be opaque, not clear. For firmer yolks, give it 2 more min."
+    }
+  ],
+  "prep": [
+    {
+      "when": "When the shop arrives",
+      "tips": [
+        "Salmon and prawns go in the coldest part of the fridge: they're 1 and 2.",
+        "Wrap the mint, coriander and parsley in damp kitchen roll in a box.",
+        "Check how many baby potatoes are left for 1 (it needs 300g). If not enough, use 80g rice."
+      ]
+    },
+    {
+      "when": "With 2",
+      "with": 2,
+      "tips": [
+        "Optional: cook 3's rice too. 200g rice, 350ml water, ½ tsp salt. Fridge half within 1 hour; reheat once only, until piping hot."
+      ]
+    },
+    {
+      "when": "The day before 3",
+      "before": 3,
+      "tips": [
+        "Optional: marinate the chicken for 3 (shawarma) and 4 (harissa) overnight. Both halves of the 600g pack get used."
+      ]
+    },
+    {
+      "when": "Reuse and waste",
+      "tips": [
+        "Chicken: 300g in 3, 300g in 4. Nothing to freeze.",
+        "Peas: 300g in 1, about 450g left in the freezer.",
+        "Quinoa: 80g of 300g in 4.",
+        "Feta: 50g in 5, about 150g left for salads or snacks.",
+        "Yoghurt: 210g of 500g used.",
+        "No breakfast this week (Ali)."
+      ]
+    }
+  ],
+  "shopping": {
+    "total": "£72.29",
+    "items": 42,
+    "skipped": [
+      "breakfast (not needed this week)"
+    ],
+    "groups": {
+      "Proteins": [
+        {
+          "name": "Tesco 2 Boneless Salmon Fillets",
+          "qty": "260g"
+        },
+        {
+          "name": "Tesco Raw King Prawns",
+          "qty": "2 × 165g"
+        },
+        {
+          "name": "Tesco British Chicken Thigh Fillets",
+          "qty": "600g",
+          "note": "300g for 3, 300g for 4"
+        },
+        {
+          "name": "Tesco Large Free Range Eggs",
+          "qty": "6",
+          "note": "for 5"
+        }
+      ],
+      "Vegetables & herbs": [
+        {
+          "name": "Tesco Fine Beans",
+          "qty": "200g"
+        },
+        {
+          "name": "Nightingale Farms Peppers",
+          "qty": "375g (3)"
+        },
+        {
+          "name": "Red onions",
+          "qty": "3 pack"
+        },
+        {
+          "name": "Aubergine",
+          "qty": "1"
+        },
+        {
+          "name": "Large garlic",
+          "qty": "1"
+        },
+        {
+          "name": "Lemons",
+          "qty": "2"
+        },
+        {
+          "name": "Lime",
+          "qty": "1"
+        },
+        {
+          "name": "Coriander",
+          "qty": "30g"
+        },
+        {
+          "name": "Flat leaf parsley",
+          "qty": "30g"
+        },
+        {
+          "name": "Mint",
+          "qty": "30g"
+        },
+        {
+          "name": "Frozen peas, baby potatoes",
+          "qty": "300g / 300g",
+          "note": "from your freezer / kitchen"
+        }
+      ],
+      "Rice & noodles": [
+        {
+          "name": "Tilda Pure Basmati Rice",
+          "qty": "500g"
+        },
+        {
+          "name": "Tesco Quinoa",
+          "qty": "300g"
+        }
+      ],
+      "Pantry & sauces": [
+        {
+          "name": "Blue Dragon Thai Green Curry Paste Pot",
+          "qty": "50g",
+          "gf": "Check GF"
+        },
+        {
+          "name": "Tesco Light Coconut Milk",
+          "qty": "400ml"
+        },
+        {
+          "name": "Tesco Harissa Paste",
+          "qty": "90g",
+          "gf": "Check GF"
+        },
+        {
+          "name": "Tesco Chickpeas in Water",
+          "qty": "400g"
+        },
+        {
+          "name": "Tesco Italian Chopped Tomatoes",
+          "qty": "400g"
+        },
+        {
+          "name": "Tesco Ground Cumin",
+          "qty": "43g",
+          "note": "yours was nearly out"
+        },
+        {
+          "name": "Fish sauce, honey, paprika, garam masala, oregano, chilli, olive oil, salt",
+          "qty": "",
+          "note": "from your cupboard"
+        }
+      ],
+      "Dairy or alternatives": [
+        {
+          "name": "Tranos Greek Feta",
+          "qty": "200g"
+        },
+        {
+          "name": "Tesco 0% Fat Greek Style Yogurt",
+          "qty": "500g"
+        },
+        {
+          "name": "Alpro Coconut No Sugar Drink",
+          "qty": "1L"
+        }
+      ],
+      "Snacks & desserts": [
+        {
+          "name": "Tesco Salt & Vinegar Rice Cakes",
+          "qty": "2 × 130g"
+        },
+        {
+          "name": "Mini Babybel Light",
+          "qty": "10"
+        },
+        {
+          "name": "Tesco Cashew Nuts",
+          "qty": "200g"
+        },
+        {
+          "name": "Tesco Finest Peru Dark Chocolate 85%",
+          "qty": "100g"
+        },
+        {
+          "name": "Tesco Red Seedless Grapes",
+          "qty": "500g"
+        },
+        {
+          "name": "Gala apples",
+          "qty": "pack"
+        },
+        {
+          "name": "Conference pears",
+          "qty": "610g"
+        },
+        {
+          "name": "Arla Protein Chocolate Pudding",
+          "qty": "5 × 200g",
+          "note": "Any 5 for £5"
+        },
+        {
+          "name": "Dash Pink Lady Apple Sparkling Water",
+          "qty": "4 × 330ml"
+        },
+        {
+          "name": "Remedy Kombucha Wild Berry",
+          "qty": "4 × 330ml"
+        }
+      ]
+    }
+  }
+}
